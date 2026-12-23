@@ -1,4 +1,4 @@
-// // class Hello{
+
 // //     public static void main(String[] args) {
 // //         System.out.println("Hello, World!");
 // //     }
@@ -7,7 +7,7 @@
 // // class Hello {
 // //     public static void main(String[] args) {
 // //         System.out.println("Hello, World!");
-// //         System.out.println("Hello, World!");
+// //         System.out.print("Hello, World!");
 // //     }
 // // }
 
@@ -87,7 +87,8 @@
 
 
 //  ----------------------------------------------------------------------------------------------------------
-// ---------------------------------------------Condition Statements in Java-------------------------------------------
+//  --------------------------------------------------------   https://www.youtube.com/watch?v=I5srDu75h_M&t=2s     ----------------------------------------------
+// ---------------------------------------------Condition Statements in Java------------------------------------------- 
 // Condition statements are used to perform different actions based on different conditions.
 // There are different types of condition statements in Java, such as if statement, if-else statement,
 //                                 if-else-if statement, switch statement.
@@ -101,7 +102,7 @@
 //                         it is used when there are multiple possible values for a variable, and we want to execute different code based on the value of that variable. 
 //                         It has syntax such as switch(variable) { case value1: // code block 1 break; case value2: // code block 2 break; ... default: // code block n }
 //   
-
+ 
 // import java.util.*;
 // public class Hello {
 
@@ -115,7 +116,7 @@
         // } 
         // else {
         //     System.out.println("Not Adult");
-        // }  
+        // }
 // ------------------------------------------------------------------------------
     // Even Odd 
     // Scanner sc = new Scanner(System.in);
@@ -250,6 +251,7 @@
 
 
 // ---------------------------------------------------------------------------------------------------------------------------------
+// ----------------------------------------   https://www.youtube.com/watch?v=0r1SfRoLuzU   ----------------------------------
 // -----------------------------------------------Loops in Java------------------------------------------------------------
 // Loops are used to execute a block of code repeatedly until a specified condition is met.
 // There are different types of loops in Java, such as for loop, while loop, do-while loop, and enhanced for loop. 
@@ -359,6 +361,7 @@
 
 
 //  ----------------------------------------------------------------------------------------------------------
+// ----------------------------   https://www.youtube.com/watch?v=bSrm9RXwBaI&t=1604s   -------------------
 //  ---------------------------------------------Classes and Objects in Java-------------------------------------------
 
 // class Pen {
@@ -375,6 +378,8 @@
 // }
 
 // ----------------------------------------------------------------------------------------------------------
+//                           This Keyword 
+
 
 // class Student{
 //     String Name;
@@ -384,7 +389,7 @@
 // public void studentinfo(){
 //     System.out.println(this.Name);
 //     System.out.println(this.Age);
-// }
+// } 
 
 // Student() {
 //     System.out.println("Constructor is Calles");
@@ -398,14 +403,17 @@
 //  Student(Student s2){
 //     this.Name = s2.Name;
 //     this.Age = s2.Age;
-//  }
-
-//  Student(){
-
-//  }
+//  } 
 // }
+//  public class Hello{
+//      public static void main(String args[]){
+//     Student s1 = new Student("Shreyash", 23);
+//     s1.studentinfo();
+//  }
 
+//  }
  
+//  ----------------------------------------------------------------------------------------------------------
 
 // public class Hello {
 //     public static void main(String args[]) {
@@ -550,6 +558,31 @@
 //         s1.studentinfo();
 //     }
 // }  
+
+
+// --------------------  Just Example of Inheritance  --------------------
+
+// class Animal{
+//      String a = "and my owner is Shreyash" ;
+// public void boow(){
+//     System.out.println("Dogs sound is Boow-Boow");
+// }
+// }
+// class Cat extends Animal{
+//     public void meeooww(){
+//       String a = "Hoow";
+//         System.out.println(" Cats sound is like Meeooww" + " " + super.a );
+//     }
+// }
+
+// class Hello{
+// public static void main(String args[]){
+//     Cat b = new Cat();
+//     b.meeooww();
+// }
+// }
+
+
 
 
 // -------------------------------------------------------------------------------------------------------
@@ -806,7 +839,149 @@
 
 
 
+//------------------------------------------------------------------------------------
 
 
+
+// // ---------------------------------------------------------------
+// import java.io.BufferedReader;
+// import java.io.InputStreamReader;
+	
+// class Hello {
+//     public static void main(String args[]) throws Exception {
+// 		BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+		
+// 		System.out.println("Enter Name: ");
+// 		String name = br.readLine();
+// 		System.out.println(name);
+		
+// 	//  Reading Integer
+		
+// 		int age = Integer.parseInt(br.readLine());
+// 		System.out.println(age);
+		
+// 	// Reading Double
+		
+// 		double salary = Double.parseDouble(br.readLine());
+// 		System.out.println(salary);
+				
+// 	}		
+// 		}
+
+	
+// -------------------------------------------
+// ------------ I/O ----------------------
+ 
+// import java.io.BufferedReader;
+// import java.io.InputStreamReader;
+// import java.io.IOException;
+
+
+// public class BufferReader {
+
+// 		public static void main(String[] args) throws IOException {
+	
+
+// 	BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+	
+// 	System.out.println("Enter Name: ");
+// 	String name = br.readLine();
+// 	System.out.println(name);
+	
+// //  Reading Integer
+	
+// 	int age = Integer.parseInt(br.readLine());
+// 	System.out.println(age);
+	
+// // Reading Double
+	
+// 	double salary = Double.parseDouble(br.readLine());
+// 	System.out.println(salary);
+
+// }
+// }
+
+// ----------------------- Console Output -----------------------------
+// import java.io.*;
+// public class Console1 {
+
+// 	public static void main(String[] args) {
+		
+// 		String ss;
+// 		char ch [];
+		
+// 		Console Obj = System.console();
+		
+			
+// 		System.out.print("Enter Your Name: ");
+// 		ss = Obj.readLine();	
+		
+// 		System.out.print("Enter Your Password: ");
+// 		ch = Obj.readPassword();
+		
+// 		String a = String.valueOf(ch);
+		
+	
+// 		System.out.println("Welcome: " + ss);
+// 		System.out.println("Password is : " + a );
+		
+// 	}  }
+
+// -----------FileInputStream ----------------
+// import java.io.*;
+
+// public class FileInputExample {
+
+// 	public static void main(String[] args) throws Exception {
+		
+// 		// File Input Stream
+		
+		
+// 		FileInputStream F1 = new FileInputStream("src\\Hlo.java");
+// 		int data;
+// 		while((data= F1.read()) != -1){
+// 			System.out.print((char)data);
+// 		}
+// 		F1.close(); 	
+
+// 	}
+
+// }
+		
+// 		// Buffered Input Stream-  Read Large files
+		
+// 		BufferedInputStream F1 = new BufferedInputStream( new FileInputStream("src\\Hlo.java"));
+// 		int data;
+// 		while((data= F1.read()) != -1){
+// 			System.out.print((char)data);
+// 		}
+// 		F1.close(); 
+		
+		
+// // Coyp a inage
+
+		
+// 		FileInputStream Fu =new FileInputStream("src\\Image\\Shreyash.jpg");
+// 		FileOutputStream Fi = new FileOutputStream("Copy.jpg");
+		
+// 		int data;
+// 		while((data =Fu.read()) != -1) {
+// 			Fi.write(data);
+			
+// 		}
+// 		Fu.close();
+// 		Fi.close();
+		
+// 		System.out.println("File Copied Successpully!!!!!");
+		
+		
+// 		//  Appending a data
+		
+		
+// 		FileOutputStream Fi = new FileOutputStream("src\\Hlo.java", true);
+// 		Fi.write("\nMy name is Shreyash Borkar".getBytes());
+// 		Fi.close();
+// }
+// }
 
 
